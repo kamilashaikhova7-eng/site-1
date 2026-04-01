@@ -1,0 +1,2204 @@
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Raleway", sans-serif
+}
+
+body,
+html {
+  height: 100%;
+  line-height: 1.8;
+}
+
+/* Full height image header */
+.bgimg-1 {
+  background-position: center;
+  background-size: cover;
+  background-image: url("background.jpg");
+  min-height: 100%;
+}
+
+.kam-bar .kam-button {
+  padding: 16px;
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+  margin: 15px;
+  padding: 15px;
+  border-collapse: collapse;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.floating {
+  float: left;
+}
+
+.floatclear {
+  clear: both;
+}
+
+input[type=tel] {
+  background-color: #bde0ee;
+}
+
+.firstletter::first-letter {
+  font-weight: bolder;
+}
+
+/* kam.CSS 5.02 March 31 2025 by Jan Egil and Borge Refsnes */
+html {
+  box-sizing: border-box
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit
+}
+
+/* Extract from normalize.css by Nicolas Gallagher and Jonathan Neal git.io/normalize */
+html {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%
+}
+
+body {
+  margin: 0
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+main,
+menu,
+nav,
+section {
+  display: block
+}
+
+summary {
+  display: list-item
+}
+
+audio,
+canvas,
+progress,
+video {
+  display: inline-block
+}
+
+progress {
+  vertical-align: baseline
+}
+
+audio:not([controls]) {
+  display: none;
+  height: 0
+}
+
+[hidden],
+template {
+  display: none
+}
+
+a {
+  background-color: transparent
+}
+
+a:active,
+a:hover {
+  outline-width: 0
+}
+
+abbr[title] {
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration: underline dotted
+}
+
+b,
+strong {
+  font-weight: bolder
+}
+
+dfn {
+  font-style: italic
+}
+
+mark {
+  background: #ff0;
+  color: #000
+}
+
+small {
+  font-size: 80%
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline
+}
+
+sub {
+  bottom: -0.25em
+}
+
+sup {
+  top: -0.5em
+}
+
+figure {
+  margin: 1em 40px
+}
+
+img {
+  border-style: none
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em
+}
+
+hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible
+}
+
+button,
+input,
+select,
+textarea,
+optgroup {
+  font: inherit;
+  margin: 0
+}
+
+optgroup {
+  font-weight: bold
+}
+
+button,
+input {
+  overflow: visible
+}
+
+button,
+select {
+  text-transform: none
+}
+
+button,
+[type=button],
+[type=reset],
+[type=submit] {
+  -webkit-appearance: button
+}
+
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0
+}
+
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText
+}
+
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: .35em .625em .75em
+}
+
+legend {
+  color: inherit;
+  display: table;
+  max-width: 100%;
+  padding: 0;
+  white-space: normal
+}
+
+textarea {
+  overflow: auto
+}
+
+[type=checkbox],
+[type=radio] {
+  padding: 0
+}
+
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto
+}
+
+[type=search] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px
+}
+
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none
+}
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit
+}
+
+/* End extract */
+html,
+body {
+  font-family: Verdana, sans-serif;
+  font-size: 15px;
+  line-height: 1.5
+}
+
+html {
+  overflow-x: hidden
+}
+
+h1 {
+  font-size: 36px
+}
+
+h2 {
+  font-size: 30px
+}
+
+h3 {
+  font-size: 24px
+}
+
+h4 {
+  font-size: 20px
+}
+
+h5 {
+  font-size: 18px
+}
+
+h6 {
+  font-size: 16px
+}
+
+.kam-serif {
+  font-family: serif
+}
+
+.kam-sans-serif {
+  font-family: sans-serif
+}
+
+.kam-cursive {
+  font-family: cursive
+}
+
+.kam-monospace {
+  font-family: monospace
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-weight: 400;
+  margin: 10px 0
+}
+
+.kam-wide {
+  letter-spacing: 4px
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 20px 0
+}
+
+.kam-image {
+  max-width: 100%;
+  height: auto
+}
+
+img {
+  vertical-align: middle
+}
+
+a {
+  color: inherit
+}
+
+.kam-table,
+.kam-table-all {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  display: table
+}
+
+.kam-table-all {
+  border: 1px solid #ccc
+}
+
+.kam-bordered tr,
+.kam-table-all tr {
+  border-bottom: 1px solid #ddd
+}
+
+.kam-striped tbody tr:nth-child(even) {
+  background-color: #f1f1f1
+}
+
+.kam-table-all tr:nth-child(odd) {
+  background-color: #fff
+}
+
+.kam-table-all tr:nth-child(even) {
+  background-color: #f1f1f1
+}
+
+.kam-hoverable tbody tr:hover,
+.kam-ul.kam-hoverable li:hover {
+  background-color: #ccc
+}
+
+.kam-centered tr th,
+.kam-centered tr td {
+  text-align: center
+}
+
+.kam-table td,
+.kam-table th,
+.kam-table-all td,
+.kam-table-all th {
+  padding: 8px 8px;
+  display: table-cell;
+  text-align: left;
+  vertical-align: top
+}
+
+.kam-table th:first-child,
+.kam-table td:first-child,
+.kam-table-all th:first-child,
+.kam-table-all td:first-child {
+  padding-left: 16px
+}
+
+.kam-btn,
+.kam-button {
+  border: none;
+  display: inline-block;
+  padding: 8px 16px;
+  vertical-align: middle;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  background-color: inherit;
+  text-align: center;
+  cursor: pointer;
+  white-space: nowrap
+}
+
+.kam-btn:hover {
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19)
+}
+
+.kam-btn,
+.kam-button {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none
+}
+
+.kam-disabled,
+.kam-btn:disabled,
+.kam-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.3
+}
+
+.kam-disabled *,
+:disabled * {
+  pointer-events: none
+}
+
+.kam-btn.kam-disabled:hover,
+.kam-btn:disabled:hover {
+  box-shadow: none
+}
+
+.kam-badge,
+.kam-tag {
+  background-color: #000;
+  color: #fff;
+  display: inline-block;
+  padding-left: 8px;
+  padding-right: 8px;
+  text-align: center
+}
+
+.kam-badge {
+  border-radius: 50%
+}
+
+.kam-ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0
+}
+
+.kam-ul li {
+  padding: 8px 16px;
+  border-bottom: 1px solid #ddd
+}
+
+.kam-ul li:last-child {
+  border-bottom: none
+}
+
+.kam-tooltip,
+.kam-display-container {
+  position: relative
+}
+
+.kam-tooltip .kam-text {
+  display: none
+}
+
+.kam-tooltip:hover .kam-text {
+  display: inline-block
+}
+
+.kam-ripple:active {
+  opacity: 0.5
+}
+
+.kam-ripple {
+  transition: opacity 0s
+}
+
+.kam-input {
+  padding: 8px;
+  display: block;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  width: 100%
+}
+
+.kam-select {
+  padding: 9px 0;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc
+}
+
+.kam-dropdown-click,
+.kam-dropdown-hover {
+  position: relative;
+  display: inline-block;
+  cursor: pointer
+}
+
+.kam-dropdown-hover:hover .kam-dropdown-content {
+  display: block
+}
+
+.kam-dropdown-hover:first-child,
+.kam-dropdown-click:hover {
+  background-color: #ccc;
+  color: #000
+}
+
+.kam-dropdown-hover:hover>.kam-button:first-child,
+.kam-dropdown-click:hover>.kam-button:first-child {
+  background-color: #ccc;
+  color: #000
+}
+
+.kam-dropdown-content {
+  cursor: auto;
+  color: #000;
+  background-color: #fff;
+  display: none;
+  position: absolute;
+  min-width: 160px;
+  margin: 0;
+  padding: 0;
+  z-index: 1
+}
+
+.kam-check,
+.kam-radio {
+  width: 24px;
+  height: 24px;
+  position: relative;
+  top: 6px
+}
+
+.kam-sidebar {
+  height: 100%;
+  width: 200px;
+  background-color: #fff;
+  position: fixed !important;
+  z-index: 1;
+  overflow: auto
+}
+
+.kam-bar-block .kam-dropdown-hover,
+.kam-bar-block .kam-dropdown-click {
+  width: 100%
+}
+
+.kam-bar-block .kam-dropdown-hover .kam-dropdown-content,
+.kam-bar-block .kam-dropdown-click .kam-dropdown-content {
+  min-width: 100%
+}
+
+.kam-bar-block .kam-dropdown-hover .kam-button,
+.kam-bar-block .kam-dropdown-click .kam-button {
+  width: 100%;
+  text-align: left;
+  padding: 8px 16px
+}
+
+.kam-main,
+#main {
+  transition: margin-left .4s
+}
+
+.kam-modal {
+  z-index: 3;
+  display: none;
+  padding-top: 100px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.4)
+}
+
+.kam-modal-content {
+  margin: auto;
+  background-color: #fff;
+  position: relative;
+  padding: 0;
+  outline: 0;
+  width: 600px
+}
+
+.kam-bar {
+  width: 100%;
+  overflow: hidden
+}
+
+.kam-center .kam-bar {
+  display: inline-block;
+  width: auto
+}
+
+.kam-bar .kam-bar-item {
+  padding: 8px 16px;
+  float: left;
+  width: auto;
+  border: none;
+  display: block;
+  outline: 0
+}
+
+.kam-bar .kam-dropdown-hover,
+.kam-bar .kam-dropdown-click {
+  position: static;
+  float: left
+}
+
+.kam-bar .kam-button {
+  white-space: normal
+}
+
+.kam-bar-block .kam-bar-item {
+  width: 100%;
+  display: block;
+  padding: 8px 16px;
+  text-align: left;
+  border: none;
+  white-space: normal;
+  float: none;
+  outline: 0
+}
+
+.kam-bar-block.kam-center .kam-bar-item {
+  text-align: center
+}
+
+.kam-block {
+  display: block;
+  width: 100%
+}
+
+.kam-responsive {
+  display: block;
+  overflow-x: auto
+}
+
+.kam-container:after,
+.kam-container:before,
+.kam-panel:after,
+.kam-panel:before,
+.kam-row:after,
+.kam-row:before,
+.kam-row-padding:after,
+.kam-row-padding:before,
+.kam-cell-row:before,
+.kam-cell-row:after,
+.kam-clear:after,
+.kam-clear:before,
+.kam-bar:before,
+.kam-bar:after {
+  content: "";
+  display: table;
+  clear: both
+}
+
+.kam-col,
+.kam-half,
+.kam-third,
+.kam-twothird,
+.kam-threequarter,
+.kam-quarter {
+  float: left;
+  width: 100%
+}
+
+.kam-col.s1 {
+  width: 8.33333%
+}
+
+.kam-col.s2 {
+  width: 16.66666%
+}
+
+.kam-col.s3 {
+  width: 24.99999%
+}
+
+.kam-col.s4 {
+  width: 33.33333%
+}
+
+.kam-col.s5 {
+  width: 41.66666%
+}
+
+.kam-col.s6 {
+  width: 49.99999%
+}
+
+.kam-col.s7 {
+  width: 58.33333%
+}
+
+.kam-col.s8 {
+  width: 66.66666%
+}
+
+.kam-col.s9 {
+  width: 74.99999%
+}
+
+.kam-col.s10 {
+  width: 83.33333%
+}
+
+.kam-col.s11 {
+  width: 91.66666%
+}
+
+.kam-col.s12 {
+  width: 99.99999%
+}
+
+@media (min-width:601px) {
+  .kam-col.m1 {
+    width: 8.33333%
+  }
+
+  .kam-col.m2 {
+    width: 16.66666%
+  }
+
+  .kam-col.m3,
+  .kam-quarter {
+    width: 24.99999%
+  }
+
+  .kam-col.m4,
+  .kam-third {
+    width: 33.33333%
+  }
+
+  .kam-col.m5 {
+    width: 41.66666%
+  }
+
+  .kam-col.m6,
+  .kam-half {
+    width: 49.99999%
+  }
+
+  .kam-col.m7 {
+    width: 58.33333%
+  }
+
+  .kam-col.m8,
+  .kam-twothird {
+    width: 66.66666%
+  }
+
+  .kam-col.m9,
+  .kam-threequarter {
+    width: 74.99999%
+  }
+
+  .kam-col.m10 {
+    width: 83.33333%
+  }
+
+  .kam-col.m11 {
+    width: 91.66666%
+  }
+
+  .kam-col.m12 {
+    width: 99.99999%
+  }
+}
+
+@media (min-width:993px) {
+  .kam-col.l1 {
+    width: 8.33333%
+  }
+
+  .kam-col.l2 {
+    width: 16.66666%
+  }
+
+  .kam-col.l3 {
+    width: 24.99999%
+  }
+
+  .kam-col.l4 {
+    width: 33.33333%
+  }
+
+  .kam-col.l5 {
+    width: 41.66666%
+  }
+
+  .kam-col.l6 {
+    width: 49.99999%
+  }
+
+  .kam-col.l7 {
+    width: 58.33333%
+  }
+
+  .kam-col.l8 {
+    width: 66.66666%
+  }
+
+  .kam-col.l9 {
+    width: 74.99999%
+  }
+
+  .kam-col.l10 {
+    width: 83.33333%
+  }
+
+  .kam-col.l11 {
+    width: 91.66666%
+  }
+
+  .kam-col.l12 {
+    width: 99.99999%
+  }
+}
+
+.kam-rest {
+  overflow: hidden
+}
+
+.kam-stretch {
+  margin-left: -16px;
+  margin-right: -16px
+}
+
+.kam-content,
+.kam-auto {
+  margin-left: auto;
+  margin-right: auto
+}
+
+.kam-content {
+  max-width: 980px
+}
+
+.kam-auto {
+  max-width: 1140px
+}
+
+.kam-cell-row {
+  display: table;
+  width: 100%
+}
+
+.kam-cell {
+  display: table-cell
+}
+
+.kam-cell-top {
+  vertical-align: top
+}
+
+.kam-cell-middle {
+  vertical-align: middle
+}
+
+.kam-cell-bottom {
+  vertical-align: bottom
+}
+
+.kam-hide {
+  display: none !important
+}
+
+.kam-show-block,
+.kam-show {
+  display: block !important
+}
+
+.kam-show-inline-block {
+  display: inline-block !important
+}
+
+@media (max-width:600px) {
+  .kam-modal-content {
+    margin: 0 10px;
+    width: auto !important
+  }
+
+  .kam-modal {
+    padding-top: 30px
+  }
+
+  .kam-dropdown-hover.kam-mobile .kam-dropdown-content,
+  .kam-dropdown-click.kam-mobile .kam-dropdown-content {
+    position: relative
+  }
+
+  .kam-hide-small {
+    display: none !important
+  }
+
+  .kam-mobile {
+    display: block;
+    width: 100% !important
+  }
+
+  .kam-bar-item.kam-mobile,
+  .kam-dropdown-hover.kam-mobile,
+  .kam-dropdown-click.kam-mobile {
+    text-align: center
+  }
+
+  .kam-dropdown-hover.kam-mobile,
+  .kam-dropdown-hover.kam-mobile .kam-btn,
+  .kam-dropdown-hover.kam-mobile .kam-button,
+  .kam-dropdown-click.kam-mobile,
+  .kam-dropdown-click.kam-mobile .kam-btn,
+  .kam-dropdown-click.kam-mobile .kam-button {
+    width: 100%
+  }
+
+  iframe {
+    width: 100%;
+    height: 250px;
+  }
+
+  video {
+    width: 100%;
+  }
+
+  table {
+    width: 100%;
+    margin: 0;
+  }
+
+  th,
+  td {
+    padding: 5px;
+    font-size: 10px;
+  }
+}
+
+@media (min-width:993px) {
+  .kam-modal-content {
+    width: 900px
+  }
+
+  .kam-hide-large {
+    display: none !important
+  }
+
+  .kam-sidebar.kam-collapse {
+    display: block !important
+  }
+}
+
+
+
+.navtop {
+  position: fixed;
+  width: 100%;
+  z-index: 1
+}
+
+.navtop {
+  top: 0
+}
+
+.kam-overlay {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 2
+}
+
+.kam-display-topleft {
+  position: absolute;
+  left: 0;
+  top: 0
+}
+
+.kam-display-topright {
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
+.kam-display-bottomleft {
+  position: absolute;
+  left: 0;
+  bottom: 0
+}
+
+.kam-display-bottomright {
+  position: absolute;
+  right: 0;
+  bottom: 0
+}
+
+.kam-display-middle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%)
+}
+
+.kam-display-left {
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  transform: translate(0%, -50%);
+  -ms-transform: translate(-0%, -50%)
+}
+
+.kam-display-right {
+  position: absolute;
+  top: 50%;
+  right: 0%;
+  transform: translate(0%, -50%);
+  -ms-transform: translate(0%, -50%)
+}
+
+.kam-display-topmiddle {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, 0%);
+  -ms-transform: translate(-50%, 0%)
+}
+
+.kam-display-bottommiddle {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 0%);
+  -ms-transform: translate(-50%, 0%)
+}
+
+.kam-display-container:hover .kam-display-hover {
+  display: block
+}
+
+.kam-display-container:hover span.kam-display-hover {
+  display: inline-block
+}
+
+.kam-display-hover {
+  display: none
+}
+
+.kam-display-position {
+  position: absolute
+}
+
+.kam-circle {
+  border-radius: 50%
+}
+
+.kam-round-small {
+  border-radius: 2px
+}
+
+.kam-round,
+.kam-round-medium {
+  border-radius: 4px
+}
+
+.kam-round-large {
+  border-radius: 8px
+}
+
+.kam-round-xlarge {
+  border-radius: 16px
+}
+
+.kam-round-xxlarge {
+  border-radius: 32px
+}
+
+.kam-row-padding,
+.kam-row-padding>.kam-half,
+.kam-row-padding>.kam-third,
+.kam-row-padding>.kam-twothird,
+.kam-row-padding>.kam-threequarter,
+.kam-row-padding>.kam-quarter,
+.kam-row-padding>.kam-col {
+  padding: 0 8px
+}
+
+.kam-container,
+.kam-panel {
+  padding: 0.01em 16px
+}
+
+.kam-panel {
+  margin-top: 16px;
+  margin-bottom: 16px
+}
+
+.kam-grid {
+  display: grid
+}
+
+.kam-grid-padding {
+  display: grid;
+  gap: 16px
+}
+
+.kam-flex {
+  display: flex
+}
+
+.kam-text-center {
+  text-align: center
+}
+
+.kam-text-bold,
+.kam-bold {
+  font-weight: bold
+}
+
+.kam-text-italic,
+.kam-italic {
+  font-style: italic
+}
+
+.kam-code,
+.kam-codespan {
+  font-family: Consolas, "courier new";
+  font-size: 16px
+}
+
+.kam-code {
+  width: auto;
+  background-color: #fff;
+  padding: 8px 12px;
+  border-left: 4px solid #4CAF50;
+  word-wrap: break-word
+}
+
+.kam-codespan {
+  color: crimson;
+  background-color: #f1f1f1;
+  padding-left: 4px;
+  padding-right: 4px;
+  font-size: 110%
+}
+
+.kam-card,
+.kam-card-2 {
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12)
+}
+
+.kam-card-4,
+.kam-hover-shadow:hover {
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2), 0 4px 20px 0 rgba(0, 0, 0, 0.19)
+}
+
+.kam-spin {
+  animation: kam-spin 2s infinite linear
+}
+
+@keyframes kam-spin {
+  0% {
+    transform: rotate(0deg)
+  }
+
+  100% {
+    transform: rotate(359deg)
+  }
+}
+
+.kam-animate-fading {
+  animation: fading 10s infinite
+}
+
+@keyframes fading {
+  0% {
+    opacity: 0
+  }
+
+  50% {
+    opacity: 1
+  }
+
+  100% {
+    opacity: 0
+  }
+}
+
+.kam-animate-opacity {
+  animation: opac 0.8s
+}
+
+@keyframes opac {
+  from {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+.kam-animate-top {
+  position: relative;
+  animation: animatetop 0.4s
+}
+
+@keyframes animatetop {
+  from {
+    top: -300px;
+    opacity: 0
+  }
+
+  to {
+    top: 0;
+    opacity: 1
+  }
+}
+
+.kam-animate-left {
+  position: relative;
+  animation: animateleft 0.4s
+}
+
+@keyframes animateleft {
+  from {
+    left: -300px;
+    opacity: 0
+  }
+
+  to {
+    left: 0;
+    opacity: 1
+  }
+}
+
+.kam-animate-right {
+  position: relative;
+  animation: animateright 0.4s
+}
+
+@keyframes animateright {
+  from {
+    right: -300px;
+    opacity: 0
+  }
+
+  to {
+    right: 0;
+    opacity: 1
+  }
+}
+
+.kam-animate-bottom {
+  position: relative;
+  animation: animatebottom 0.4s
+}
+
+@keyframes animatebottom {
+  from {
+    bottom: -300px;
+    opacity: 0
+  }
+
+  to {
+    bottom: 0;
+    opacity: 1
+  }
+}
+
+.kam-animate-zoom {
+  animation: animatezoom 0.6s
+}
+
+@keyframes animatezoom {
+  from {
+    transform: scale(0)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+.kam-animate-input {
+  transition: width 0.4s ease-in-out
+}
+
+.kam-animate-input:focus {
+  width: 100% !important
+}
+
+.kam-opacity,
+.kam-hover-opacity:hover {
+  opacity: 0.60
+}
+
+.kam-opacity-off,
+.kam-hover-opacity-off:hover {
+  opacity: 1
+}
+
+.kam-opacity-max {
+  opacity: 0.25
+}
+
+.kam-opacity-min {
+  opacity: 0.75
+}
+
+.kam-greyscale-max,
+.kam-grayscale-max,
+.kam-hover-greyscale:hover,
+.kam-hover-grayscale:hover {
+  filter: grayscale(100%)
+}
+
+.kam-greyscale,
+.kam-grayscale {
+  filter: grayscale(75%)
+}
+
+.kam-greyscale-min,
+.kam-grayscale-min {
+  filter: grayscale(50%)
+}
+
+.kam-sepia {
+  filter: sepia(75%)
+}
+
+.kam-sepia-max,
+.kam-hover-sepia:hover {
+  filter: sepia(100%)
+}
+
+.kam-sepia-min {
+  filter: sepia(50%)
+}
+
+.kam-tiny {
+  font-size: 10px !important
+}
+
+.kam-small {
+  font-size: 12px !important
+}
+
+.kam-medium {
+  font-size: 15px !important
+}
+
+.kam-large {
+  font-size: 18px !important
+}
+
+.kam-xlarge {
+  font-size: 24px !important
+}
+
+.kam-xxlarge {
+  font-size: 36px !important
+}
+
+.kam-xxxlarge {
+  font-size: 48px !important
+}
+
+.kam-jumbo {
+  font-size: 64px !important
+}
+
+.kam-left-align {
+  text-align: left !important
+}
+
+.kam-right-align {
+  text-align: right !important
+}
+
+.kam-justify {
+  text-align: justify !important
+}
+
+.kam-center {
+  text-align: center !important
+}
+
+.kam-border-0 {
+  border: 0 !important
+}
+
+.kam-border {
+  border: 1px solid #ccc !important
+}
+
+.kam-border-top {
+  border-top: 1px solid #ccc !important
+}
+
+.kam-border-bottom {
+  border-bottom: 1px solid #ccc !important
+}
+
+.kam-border-left {
+  border-left: 1px solid #ccc !important
+}
+
+.kam-border-right {
+  border-right: 1px solid #ccc !important
+}
+
+.kam-topbar {
+  border-top: 6px solid #ccc !important
+}
+
+.kam-bottombar {
+  border-bottom: 6px solid #ccc !important
+}
+
+.kam-leftbar {
+  border-left: 6px solid #ccc !important
+}
+
+.kam-rightbar {
+  border-right: 6px solid #ccc !important
+}
+
+.kam-section,
+.kam-code {
+  margin-top: 16px !important;
+  margin-bottom: 16px !important
+}
+
+.kam-margin {
+  margin: 16px !important
+}
+
+.kam-margin-top {
+  margin-top: 16px !important
+}
+
+.kam-margin-bottom {
+  margin-bottom: 16px !important
+}
+
+.kam-margin-left {
+  margin-left: 16px !important
+}
+
+.kam-margin-right {
+  margin-right: 16px !important
+}
+
+.kam-padding-small {
+  padding: 4px 8px !important
+}
+
+.kam-padding {
+  padding: 8px 16px !important
+}
+
+.kam-padding-large {
+  padding: 12px 24px !important
+}
+
+.kam-padding-16 {
+  padding-top: 16px !important;
+  padding-bottom: 16px !important
+}
+
+.kam-padding-24 {
+  padding-top: 24px !important;
+  padding-bottom: 24px !important
+}
+
+.kam-padding-32 {
+  padding-top: 32px !important;
+  padding-bottom: 32px !important
+}
+
+.kam-padding-48 {
+  padding-top: 48px !important;
+  padding-bottom: 48px !important
+}
+
+.kam-padding-64 {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important
+}
+
+.kam-padding-top-64 {
+  padding-top: 64px !important
+}
+
+.kam-padding-top-48 {
+  padding-top: 48px !important
+}
+
+.kam-padding-top-32 {
+  padding-top: 32px !important
+}
+
+.kam-padding-top-24 {
+  padding-top: 24px !important
+}
+
+.kam-left {
+  float: left !important
+}
+
+.kam-right {
+  float: right !important
+}
+
+.kam-button:hover {
+  color: #000 !important;
+  background-color: #ccc !important
+}
+
+.kam-transparent,
+.kam-hover-none:hover {
+  background-color: transparent !important
+}
+
+.kam-hover-none:hover {
+  box-shadow: none !important
+}
+
+.kam-rtl {
+  direction: rtl
+}
+
+.kam-ltr {
+  direction: ltr
+}
+
+/* Colors */
+.kam-amber,
+.kam-hover-amber:hover {
+  color: #000 !important;
+  background-color: #ffc107 !important
+}
+
+.kam-aqua,
+.kam-hover-aqua:hover {
+  color: #000 !important;
+  background-color: #00ffff !important
+}
+
+.kam-blue,
+.kam-hover-blue:hover {
+  color: #fff !important;
+  background-color: #2196F3 !important
+}
+
+.kam-light-blue,
+.kam-hover-light-blue:hover {
+  color: #000 !important;
+  background-color: #87CEEB !important
+}
+
+.kam-brown,
+.kam-hover-brown:hover {
+  color: #fff !important;
+  background-color: #795548 !important
+}
+
+.kam-cyan,
+.kam-hover-cyan:hover {
+  color: #000 !important;
+  background-color: #00bcd4 !important
+}
+
+.kam-blue-grey,
+.kam-hover-blue-grey:hover,
+.kam-blue-gray,
+.kam-hover-blue-gray:hover {
+  color: #fff !important;
+  background-color: #607d8b !important
+}
+
+.kam-green,
+.kam-hover-green:hover {
+  color: #fff !important;
+  background-color: #4CAF50 !important
+}
+
+.kam-light-green,
+.kam-hover-light-green:hover {
+  color: #000 !important;
+  background-color: #8bc34a !important
+}
+
+.kam-indigo,
+.kam-hover-indigo:hover {
+  color: #fff !important;
+  background-color: #3f51b5 !important
+}
+
+.kam-khaki,
+.kam-hover-khaki:hover {
+  color: #000 !important;
+  background-color: #f0e68c !important
+}
+
+.kam-lime,
+.kam-hover-lime:hover {
+  color: #000 !important;
+  background-color: #cddc39 !important
+}
+
+.kam-orange,
+.kam-hover-orange:hover {
+  color: #000 !important;
+  background-color: #ff9800 !important
+}
+
+.kam-deep-orange,
+.kam-hover-deep-orange:hover {
+  color: #fff !important;
+  background-color: #ff5722 !important
+}
+
+.kam-pink,
+.kam-hover-pink:hover {
+  color: #fff !important;
+  background-color: #e91e63 !important
+}
+
+.kam-purple,
+.kam-hover-purple:hover {
+  color: #fff !important;
+  background-color: #9c27b0 !important
+}
+
+.kam-deep-purple,
+.kam-hover-deep-purple:hover {
+  color: #fff !important;
+  background-color: #673ab7 !important
+}
+
+.kam-red,
+.kam-hover-red:hover {
+  color: #fff !important;
+  background-color: #f44336 !important
+}
+
+.kam-sand,
+.kam-hover-sand:hover {
+  color: #000 !important;
+  background-color: #fdf5e6 !important
+}
+
+.kam-teal,
+.kam-hover-teal:hover {
+  color: #fff !important;
+  background-color: #009688 !important
+}
+
+.kam-yellow,
+.kam-hover-yellow:hover {
+  color: #000 !important;
+  background-color: #ffeb3b !important
+}
+
+.kam-white,
+.kam-hover-white:hover {
+  color: #000 !important;
+  background-color: #fff !important
+}
+
+.kam-black,
+.kam-hover-black:hover {
+  color: #fff !important;
+  background-color: #000 !important
+}
+
+.kam-grey,
+.kam-hover-grey:hover,
+.kam-gray,
+.kam-hover-gray:hover {
+  color: #000 !important;
+  background-color: #9e9e9e !important
+}
+
+.kam-light-grey,
+.kam-hover-light-grey:hover,
+.kam-light-gray,
+.kam-hover-light-gray:hover {
+  color: #000 !important;
+  background-color: #f1f1f1 !important
+}
+
+.kam-dark-grey,
+.kam-hover-dark-grey:hover,
+.kam-dark-gray,
+.kam-hover-dark-gray:hover {
+  color: #fff !important;
+  background-color: #616161 !important
+}
+
+.kam-asphalt,
+.kam-hover-asphalt:hover {
+  color: #fff !important;
+  background-color: #343a40 !important
+}
+
+.kam-crimson,
+.kam-hover-crimson:hover {
+  color: #fff !important;
+  background-color: #a20025 !important
+}
+
+.kam-cobalt,
+kam-hover-cobalt:hover {
+  color: #fff !important;
+  background-color: #0050ef !important
+}
+
+.kam-emerald,
+.kam-hover-emerald:hover {
+  color: #fff !important;
+  background-color: #008a00 !important
+}
+
+.kam-olive,
+.kam-hover-olive:hover {
+  color: #fff !important;
+  background-color: #6d8764 !important
+}
+
+.kam-paper,
+.kam-hover-paper:hover {
+  color: #000 !important;
+  background-color: #f8f9fa !important
+}
+
+.kam-sienna,
+.kam-hover-sienna:hover {
+  color: #fff !important;
+  background-color: #a0522d !important
+}
+
+.kam-taupe,
+.kam-hover-taupe:hover {
+  color: #fff !important;
+  background-color: #87794e !important
+}
+
+.kam-danger {
+  color: #fff !important;
+  background-color: #dd0000 !important
+}
+
+.kam-note {
+  color: #000 !important;
+  background-color: #fff599 !important
+}
+
+.kam-info {
+  color: #fff !important;
+  background-color: #0a6fc2 !important
+}
+
+.kam-warning {
+  color: #000 !important;
+  background-color: #ffb305 !important
+}
+
+.kam-success {
+  color: #fff !important;
+  background-color: #008a00 !important
+}
+
+.kam-pale-red,
+.kam-hover-pale-red:hover {
+  color: #000 !important;
+  background-color: #ffdddd !important
+}
+
+.kam-pale-green,
+.kam-hover-pale-green:hover {
+  color: #000 !important;
+  background-color: #ddffdd !important
+}
+
+.kam-pale-yellow,
+.kam-hover-pale-yellow:hover {
+  color: #000 !important;
+  background-color: #ffffcc !important
+}
+
+.kam-pale-blue,
+.kam-hover-pale-blue:hover {
+  color: #000 !important;
+  background-color: #ddffff !important
+}
+
+.kam-text-amber,
+.kam-hover-text-amber:hover {
+  color: #ffc107 !important
+}
+
+.kam-text-aqua,
+.kam-hover-text-aqua:hover {
+  color: #00ffff !important
+}
+
+.kam-text-blue,
+.kam-hover-text-blue:hover {
+  color: #2196F3 !important
+}
+
+.kam-text-light-blue,
+.kam-hover-text-light-blue:hover {
+  color: #87CEEB !important
+}
+
+.kam-text-brown,
+.kam-hover-text-brown:hover {
+  color: #795548 !important
+}
+
+.kam-text-cyan,
+.kam-hover-text-cyan:hover {
+  color: #00bcd4 !important
+}
+
+.kam-text-blue-grey,
+.kam-hover-text-blue-grey:hover,
+.kam-text-blue-gray,
+.kam-hover-text-blue-gray:hover {
+  color: #607d8b !important
+}
+
+.kam-text-green,
+.kam-hover-text-green:hover {
+  color: #4CAF50 !important
+}
+
+.kam-text-light-green,
+.kam-hover-text-light-green:hover {
+  color: #8bc34a !important
+}
+
+.kam-text-indigo,
+.kam-hover-text-indigo:hover {
+  color: #3f51b5 !important
+}
+
+.kam-text-khaki,
+.kam-hover-text-khaki:hover {
+  color: #b4aa50 !important
+}
+
+.kam-text-lime,
+.kam-hover-text-lime:hover {
+  color: #cddc39 !important
+}
+
+.kam-text-orange,
+.kam-hover-text-orange:hover {
+  color: #ff9800 !important
+}
+
+.kam-text-deep-orange,
+.kam-hover-text-deep-orange:hover {
+  color: #ff5722 !important
+}
+
+.kam-text-pink,
+.kam-hover-text-pink:hover {
+  color: #e91e63 !important
+}
+
+.kam-text-purple,
+.kam-hover-text-purple:hover {
+  color: #9c27b0 !important
+}
+
+.kam-text-deep-purple,
+.kam-hover-text-deep-purple:hover {
+  color: #673ab7 !important
+}
+
+.kam-text-red,
+.kam-hover-text-red:hover {
+  color: #f44336 !important
+}
+
+.kam-text-sand,
+.kam-hover-text-sand:hover {
+  color: #fdf5e6 !important
+}
+
+.kam-text-teal,
+.kam-hover-text-teal:hover {
+  color: #009688 !important
+}
+
+.kam-text-yellow,
+.kam-hover-text-yellow:hover {
+  color: #d2be0e !important
+}
+
+.kam-text-white,
+.kam-hover-text-white:hover {
+  color: #fff !important
+}
+
+.kam-text-black,
+.kam-hover-text-black:hover {
+  color: #000 !important
+}
+
+.kam-text-grey,
+.kam-hover-text-grey:hover,
+.kam-text-gray,
+.kam-hover-text-gray:hover {
+  color: #757575 !important
+}
+
+.kam-text-light-grey,
+.kam-hover-text-light-grey:hover,
+.kam-text-light-gray,
+.kam-hover-text-light-gray:hover {
+  color: #f1f1f1 !important
+}
+
+.kam-text-dark-grey,
+.kam-hover-text-dark-grey:hover,
+.kam-text-dark-gray,
+.kam-hover-text-dark-gray:hover {
+  color: #3a3a3a !important
+}
+
+.kam-border-amber,
+.kam-hover-border-amber:hover {
+  border-color: #ffc107 !important
+}
+
+.kam-border-aqua,
+.kam-hover-border-aqua:hover {
+  border-color: #00ffff !important
+}
+
+.kam-border-blue,
+.kam-hover-border-blue:hover {
+  border-color: #2196F3 !important
+}
+
+.kam-border-light-blue,
+.kam-hover-border-light-blue:hover {
+  border-color: #87CEEB !important
+}
+
+.kam-border-brown,
+.kam-hover-border-brown:hover {
+  border-color: #795548 !important
+}
+
+.kam-border-cyan,
+.kam-hover-border-cyan:hover {
+  border-color: #00bcd4 !important
+}
+
+.kam-border-blue-grey,
+.kam-hover-border-blue-grey:hover,
+.kam-border-blue-gray,
+.kam-hover-border-blue-gray:hover {
+  border-color: #607d8b !important
+}
+
+.kam-border-green,
+.kam-hover-border-green:hover {
+  border-color: #4CAF50 !important
+}
+
+.kam-border-light-green,
+.kam-hover-border-light-green:hover {
+  border-color: #8bc34a !important
+}
+
+.kam-border-indigo,
+.kam-hover-border-indigo:hover {
+  border-color: #3f51b5 !important
+}
+
+.kam-border-khaki,
+.kam-hover-border-khaki:hover {
+  border-color: #f0e68c !important
+}
+
+.kam-border-lime,
+.kam-hover-border-lime:hover {
+  border-color: #cddc39 !important
+}
+
+.kam-border-orange,
+.kam-hover-border-orange:hover {
+  border-color: #ff9800 !important
+}
+
+.kam-border-deep-orange,
+.kam-hover-border-deep-orange:hover {
+  border-color: #ff5722 !important
+}
+
+.kam-border-pink,
+.kam-hover-border-pink:hover {
+  border-color: #e91e63 !important
+}
+
+.kam-border-purple,
+.kam-hover-border-purple:hover {
+  border-color: #9c27b0 !important
+}
+
+.kam-border-deep-purple,
+.kam-hover-border-deep-purple:hover {
+  border-color: #673ab7 !important
+}
+
+.kam-border-red,
+.kam-hover-border-red:hover {
+  border-color: #f44336 !important
+}
+
+.kam-border-sand,
+.kam-hover-border-sand:hover {
+  border-color: #fdf5e6 !important
+}
+
+.kam-border-teal,
+.kam-hover-border-teal:hover {
+  border-color: #009688 !important
+}
+
+.kam-border-yellow,
+.kam-hover-border-yellow:hover {
+  border-color: #ffeb3b !important
+}
+
+.kam-border-white,
+.kam-hover-border-white:hover {
+  border-color: #fff !important
+}
+
+.kam-border-black,
+.kam-hover-border-black:hover {
+  border-color: #000 !important
+}
+
+.kam-border-grey,
+.kam-hover-border-grey:hover,
+.kam-border-gray,
+.kam-hover-border-gray:hover {
+  border-color: #9e9e9e !important
+}
+
+.kam-border-light-grey,
+.kam-hover-border-light-grey:hover,
+.kam-border-light-gray,
+.kam-hover-border-light-gray:hover {
+  border-color: #f1f1f1 !important
+}
+
+.kam-border-dark-grey,
+.kam-hover-border-dark-grey:hover,
+.kam-border-dark-gray,
+.kam-hover-border-dark-gray:hover {
+  border-color: #616161 !important
+}
+
+.kam-border-pale-red,
+.kam-hover-border-pale-red:hover {
+  border-color: #ffe7e7 !important
+}
+
+.kam-border-pale-green,
+.kam-hover-border-pale-green:hover {
+  border-color: #e7ffe7 !important
+}
+
+.kam-border-pale-yellow,
+.kam-hover-border-pale-yellow:hover {
+  border-color: #ffffcc !important
+}
+
+.kam-border-pale-blue,
+.kam-hover-border-pale-blue:hover {
+  border-color: #e7ffff !important
+}
+
+.dark-mode,
+.dark-mode span,
+.dark-mode h1 {
+  background-color: black;
+  color: white;
+}
+
+.dark-mode table,
+.dark-mode th,
+.dark-mode td {
+  border: 1px solid white;
+}
+
+.whiteback {
+  background-color: white;
+}
+
+.question-container {
+  font-size: 20px;
+  margin-bottom: 15px;
+  border: 1px solid black;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.answer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 15px;
+
+}
+
+.answer-btn {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: white;
+  font-size:medium;
+}
+.results-container {
+  font-size: 20px;
+}
+.discount {
+  color: red !important;;
+  font-weight:bold;
+}
+.dark-mode .answer-btn {
+  background-color: black;
+  color: white;
+  border:1px solid white;
+}
+
+.dark-mode .results-container {
+  color: white;
+}
+
+.dark-mode .question-container {
+  border:1px solid white;
+}

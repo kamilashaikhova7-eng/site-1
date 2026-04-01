@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Portfolio Maker</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+  <nav class="navtop">
+    <div class="kam-bar kam-dark-grey kam-card" id="myNavbar">
+      <a href="#home" class="kam-bar-item kam-button kam-wide">Course Project</a>
+      <!-- Left-sided navbar links -->
+      <div class="kam-left kam-hide-small">
+        <a href="#about" class="kam-bar-item kam-button">ABOUT</a>
+        <a href="#team" class="kam-bar-item kam-button"><i class="fa fa-user"></i> TEAM</a>
+        <a href="#pricing" class="kam-bar-item kam-button"><i class="fa fa-usd"></i> PRICING</a>
+        <button class="kam-bar-item kam-button" onclick="changetheme()">CHANGE THEME</button>
+      </div>
+      <!-- Hide right-floated links on small screens and replace them with a menu icon -->
+
+      <a href="javascript:void(0)" class="kam-bar-item kam-button kam-right kam-hide-large kam-hide-medium"
+        onclick="kam_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </nav>>
+
+  <!-- Sidebar on small screens when clicking the menu icon -->
+  <nav class="kam-sidebar kam-bar-block kam-black kam-card kam-animate-left kam-hide-medium kam-hide-large"
+    style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="kam_close()" class="kam-bar-item kam-button kam-large kam-padding-16">Close
+      ×</a>
+    <a href="#about" onclick="kam_close()" class="kam-bar-item kam-button">ABOUT</a>
+    <a href="#team" onclick="kam_close()" class="kam-bar-item kam-button">TEAM</a>
+    <a href="#pricing" onclick="kam_close()" class="kam-bar-item kam-button">PRICING</a>
+    <a href="#contact" onclick="kam_close()" class="kam-bar-item kam-button">CONTACT</a>
+    <button onclick="changetheme()" class="kam-bar-item kam-button">CHANGE THEME</a>
+  </nav>
+
+  <!-- Header with full-height image -->
+  <header class="bgimg-1 kam-display-container kam-grayscale-min" id="home">
+    <div class="kam-display-left" style="padding:48px">
+      <h1 class="kam-jumbo kam-hide-small whiteback">You give us the talent</h1><br>
+      <span class="kam-xxlarge kam-hide-large kam-hide-medium whiteback">You give us the talent</span><br>
+      <span class="kam-large whiteback">We give you the results.</span>
+      <p class="mobilechange"><a href="#about"
+          class="kam-button kam-white kam-padding-large kam-large kam-margin-top kam-opacity kam-hover-opacity-off"><strong>Reach
+            your dreams</strong></a></p>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <div class="kam-container" style="padding:128px 16px" id="about">
+      <h3 class="kam-center">ABOUT US</h3>
+      <p class="kam-center kam-large">We are a company that helps young artists make a portfolio, find their audience,
+        and organize their first exhibition. </p>
+      <div class="kam-row-padding kam-center" style="margin-top:64px">
+        <div class="kam-quarter">
+          <i class="fa fa-desktop kam-margin-bottom kam-jumbo kam-center"></i>
+          <p class="kam-large firstletter">Making your plan</p>
+          <p>You apply for our help - we reply timely. Our team will build a 3-month, 6-month, or a 1-year plan for your
+            promotion that suits specifically you.</p>
+        </div>
+        <div class="kam-quarter">
+          <i class="fa fa-heart kam-margin-bottom kam-jumbo"></i>
+          <p class="kam-large firstletter">Connecting</p>
+          <p>We will connect you with gallerists and art-managers so that you can start showcasing your art in no time.
+            We promote you on a variety of services that will attract <em>your</em> audience. </p>
+        </div>
+        <div class="kam-quarter">
+          <i class="fa fa-diamond kam-margin-bottom kam-jumbo"></i>
+          <p class="kam-large firstletter">Portfolio</p>
+          <p>You tell us about your work in an informal and calm atmosphere and share your projects. We make an
+            organized and professional portfolio that shows your best sides.</p>
+        </div>
+        <div class="kam-quarter">
+          <i class="fa fa-cog kam-margin-bottom kam-jumbo"></i>
+          <p class="kam-large firstletter">Support</p>
+          <p>Our team will support your journey throughout the whole period of our collaboration. After the period ends,
+            you can still contact our team a number of times (depends on the duration) if you have any questions or
+            concerns.</p>
+        </div>
+      </div>
+    </div>
+    <hr style="height:2px;border-width:0;color:gray;background-color:gray">
+    <!-- Team Section -->
+    <div class="kam-container" style="padding:128px 16px" id="team">
+      <h3 class="kam-center">THE TEAM</h3>
+      <p class="kam-center kam-large">Who you are going to work with</p>
+      <div class="kam-row-padding kam-grayscale" style="margin-top:64px">
+        <div class="kam-col l3 m6 kam-margin-bottom">
+          <div class="kam-card">
+            <img src="team1.jpg" alt="Kamila" style="width:100%">
+            <div class="kam-container">
+              <h3>Kamila</h3>
+              <p class="kam-opacity">CEO & Founder</p>
+              <p>Have her artworks exhibited in global-level famous galleries. Collaborates with multiple gallerists.
+                Has opened her own gallery in X Museum. Author of the artworks <q>When we were young</q>, <q>My chemical
+                  romance</q>, and <q>Panic at the Disco</q>.</p>
+              <p><a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank"
+                  class="kam-button kam-light-grey kam-block"><i class="fa fa-envelope"></i> Contact</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="kam-col l3 m6 kam-margin-bottom">
+          <div class="kam-card">
+            <img src="team2.jpg" alt="Messi" style="width:100%">
+            <div class="kam-container">
+              <h3>Messi</h3>
+              <p class="kam-opacity">Team Support Manager</p>
+              <p>Years of experience in the field.</p>
+              <p><a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank"
+                  class="kam-button kam-light-grey kam-block"><i class="fa fa-envelope"></i> Contact</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="kam-col l3 m6 kam-margin-bottom">
+          <div class="kam-card">
+            <img src="team3.jpg" alt="Castiel" style="width:100%">
+            <div class="kam-container">
+              <h3>Castiel</h3>
+              <p class="kam-opacity">Portfolio Maker</p>
+              <p>Years of experience in the field.</p>
+              <p><a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank"
+                  class="kam-button kam-light-grey kam-block"><i class="fa fa-envelope"></i> Contact</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="kam-col l3 m6 kam-margin-bottom">
+          <div class="kam-card">
+            <img src="team4.jpg" alt="Kaisel" style="width:100%">
+            <div class="kam-container">
+              <h3>Kaisel</h3>
+              <p class="kam-opacity">Connnections manager</p>
+              <p>Years of experience in the field.</p>
+              <p><a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank"
+                  class="kam-button kam-light-grey kam-block"><i class="fa fa-envelope"></i> Contact</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Pricing Section -->
+    <div class="kam-container kam-center" style="padding:128px 16px" id="pricing">
+      <h3>PRICING</h3>
+      <p class="kam-large">Choose a pricing plan that fits your needs.</p>
+      <div class="kam-row-padding" style="margin-top:64px">
+        <div class="kam-third kam-section">
+          <ul class="kam-ul kam-white kam-hover-shadow">
+            <li class="kam-black kam-xlarge kam-padding-32">Basic</li>
+            <li class="kam-padding-16"><b>3-month</b> Duration</li>
+            <li class="kam-padding-16"><b>3</b> More meetings after the end of the period</li>
+            <li class="kam-padding-16">A quick promotion plan</li>
+            <li class="kam-padding-16"><b>Endless</b> Support</li>
+            <li class="kam-padding-16">
+              <h2 class="kam-wide">$ 300</h2>
+              <span class="kam-opacity">for the whole period</span>
+            </li>
+            <li class="kam-light-grey kam-padding-24">
+              <a href="#contact" class="kam-button kam-black kam-padding-large">Sign Up</a>
+            </li>
+          </ul>
+        </div>
+        <div class="kam-third">
+          <ul class="kam-ul kam-white kam-hover-shadow">
+            <li class="kam-red kam-xlarge kam-padding-48">Pro</li>
+            <li class="kam-padding-16"><b>6-month</b> Duration</li>
+            <li class="kam-padding-16"><b>7</b> More meetings after the end of the period</li>
+            <li class="kam-padding-16">A medium promotion and supoort plan to be firmly established in the field.</li>
+            <li class="kam-padding-16"><b>Endless</b> Support</li>
+            <li class="kam-padding-16">
+              <h2 class="kam-wide">$ 700</h2>
+              <span class="kam-opacity">for the whole period</span>
+            </li>
+            <li class="kam-light-grey kam-padding-24">
+              <a href="#contact" class="kam-button kam-black kam-padding-large">Sign Up</a>
+            </li>
+          </ul>
+        </div>
+        <div class="kam-third kam-section">
+          <ul class="kam-ul kam-white kam-hover-shadow">
+            <li class="kam-black kam-xlarge kam-padding-32">Premium</li>
+            <li class="kam-padding-16"><b>1-year</b> Duration</li>
+            <li class="kam-padding-16"><b>15</b> More meetings after the end of the period</li>
+            <li class="kam-padding-16">A long promotion and support plan to reach popularity in the field.</li>
+            <li class="kam-padding-16"><b>Endless</b> Support</li>
+            <li class="kam-padding-16">
+              <h2 class="kam-wide">$ 1000</h2>
+              <span class="kam-opacity">for the whole period</span>
+            </li>
+            <li class="kam-light-grey kam-padding-24">
+              <a href="#contact" class="kam-button kam-black kam-padding-large">Sign Up</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quiz Section -->
+    <div class="kam-container kam-center" style="padding:96px 16px">
+      <hr style="height:2px;border-width:0;color:gray;background-color:gray">
+      <h3>Want to have a DISCOUNT?</h3>
+      <p class="kam-large" id="want">Complete this short quiz on the knowledge of our company to get a discount!</p>
+      <div class="question-container" id="questionCont"></div>
+      <h1 class="answer-container"></h1>
+      <div class="results-container Results"></div>
+      <hr style="height:2px;border-width:0;color:gray;background-color:gray">
+    </div>
+
+    <!-- Contact Section -->
+    <div class="kam-container" style="padding:128px 16px" id="contact">
+      <h3 class="kam-center">CONTACT</h3>
+      <p class="kam-center kam-large">Lets get in touch. Send us a message:</p>
+      <div style="margin-top:48px">
+        <p><i class="fa fa-map-marker fa-fw kam-xxlarge kam-margin-right"></i> Astana, Kazakhstan</p>
+        <p><i class="fa fa-phone fa-fw kam-xxlarge kam-margin-right"></i> Phone: +7 771 580 7747</p>
+        <p><i class="fa fa-envelope fa-fw kam-xxlarge kam-margin-right"> </i> Email: kamila.shaikhova@nu.edu.kz</p>
+        <br>
+        <form action="thankpage.html" target="_blank">
+          <p><input class="kam-input kam-border" type="text" placeholder="Name" required name="Name"></p>
+          <p><input class="kam-input kam-border" type="text" placeholder="Email" required name="Email"></p>
+          <p><input class="kam-input kam-border" type="text" placeholder="Subject" required name="Subject"></p>
+          <p><input class="kam-input kam-border" type="text" placeholder="Message" required name="Message"></p>
+          <p><input class="kam-input kam-border" type="tel" placeholder="Phone number" required name="Phone number"></p>
+          <p>
+            <button class='kam-button kam-black' id="submitbtn" type="submit">
+              <i class="fa fa-paper-plane"></i> SEND MESSAGE
+            </button>
+          </p>
+        </form>
+        <table>
+          <caption class="kam-large">Or come straight to our office:</caption>
+          <tr>
+            <th>Address</th>
+            <th>Working hours</th>
+          </tr>
+          <tr>
+            <td>Nazarbayev University</td>
+            <td>
+              <pre>
+Monday    09:00 - 18:00
+Tuesday   09:00 - 18:00
+Wednesday 09:00 - 18:00
+Thursday  09:00 - 18:00
+Friday    09:00 - 17:00
+Saturday  Closed
+Sunday    Closed
+</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>NIS</td>
+            <td>
+              <pre>
+Monday    08:00 - 17:00
+Tuesday   08:00 - 17:00
+Wednesday 08:00 - 17:00
+Thursday  08:00 - 17:00
+Friday    08:00 - 17:00
+Saturday  09:00 - 16:00
+Sunday    Closed
+</pre>
+            </td>
+          </tr>
+        </table>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2505.971672210371!2d71.3981646!3d51.0905303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x424585a5651070df%3A0xa0e423d92f946f00!2z0J3QsNC30LDRgNCx0LDQtdCyINCj0L3QuNCy0LXRgNGB0LjRgtC10YI!5e0!3m2!1sru!2skz!4v1771156480509!5m2!1sru!2skz"
+          width="40%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5960.994703575941!2d71.38863640937961!3d51.08466385568174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x424585a17b2779c1%3A0xe6b68a2d176d5778!2sNazarbayev%20Intellectual%20School!5e0!3m2!1sru!2skz!4v1771160649114!5m2!1sru!2skz"
+          width="40%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <!--Our Work-->
+    <div class="kam-container" style="padding:128px 16px">
+      <hr style="height:2px;border-width:0;color:gray;background-color:gray">
+      <h3 class="kam-center">OUR RESULTS</h3>
+      <div class="floating"><video width="360" height="640" controls>
+          <source src="video.mp4" type="video/mp4">
+        </video></div>
+      <div class="floating"><video width="360" height="640" controls>
+          <source src="video2.mp4" type="video/mp4">
+        </video></div>
+      <div class="floating"><video width="360" height="640" controls>
+          <source src="video3.mp4" type="video/mp4">
+        </video></div>
+      <p class="kam-center kam-large floatclear">And this is only a small portion of results our clients have achieved.
+      </p>
+    </div>
+  </main>
+
+
+
+  <!-- Footer -->
+  <footer class="kam-center kam-black kam-padding-64">
+    <a href="#home" class="kam-button kam-light-grey"><i class="fa fa-arrow-up kam-margin-right"></i>To the top</a>
+  </footer>
+
+  <script>
+    // Modal Image Gallery
+    function onClick(element) {
+      document.getElementById("img01").src = element.src;
+      document.getElementById("modal01").style.display = "block";
+      var captionText = document.getElementById("caption");
+      captionText.innerHTML = element.alt;
+    }
+
+
+    // Toggle between showing and hiding the sidebar when clicking the menu icon
+    var mySidebar = document.getElementById("mySidebar");
+
+    function kam_open() {
+      if (mySidebar.style.display === 'block') {
+        mySidebar.style.display = 'none';
+      } else {
+        mySidebar.style.display = 'block';
+      }
+    }
+
+    // Close the sidebar with the close button
+    function kam_close() {
+      mySidebar.style.display = "none";
+    }
+  </script>
+
+  <script src="javacode.js"></script>
+
+</body>
+
+</html>
